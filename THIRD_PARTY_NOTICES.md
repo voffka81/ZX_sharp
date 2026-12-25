@@ -14,6 +14,10 @@ References:
 
 The exact embedded image's provenance and checksum, and the current rights holder's position, have not yet been independently verified. This notice records the historical permission rather than certifying the image's legal status.
 
+## Z80 instruction implementation
+
+The maintainer recalls using an existing implementation, possibly written in C, as a basis or reference while substantially reworking the instruction implementation in C#. The memory implementation was independently written by the maintainer. The exact upstream source and applicable license have not been identified. No claim of exclusively original authorship or completed license clearance is made for the instruction implementation. Any applicable third-party rights and license obligations remain in effect.
+
 ## Other components
 
 The Windows frontend uses NAudio 2.1.0. Dependencies retain their respective licenses. A complete dependency, source provenance and graphical asset review is pending.
