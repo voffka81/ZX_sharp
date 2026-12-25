@@ -43,4 +43,4 @@ Browser audio is not implemented. Frame pacing, CPU timing accuracy and file com
 
 ## Copyright and licensing
 
-The embedded Spectrum firmware is subject to separate copyright and historical redistribution conditions; see [third-party notices](THIRD_PARTY_NOTICES.md). No general open-source license for the emulator source has been established yet. Use only program images you are entitled to use.
+The embedded Spectrum firmware is subject to separate copyright and historical redistribution conditions; see [third-party notices](THIRD_PARTY_NOTICES.md). Copyright © Vladimir Koshevarov for original contributions. All rights reserved in those contributions. No general open-source license is granted for the emulator source. Third-party rights and applicable license obligations remain unaffected. The Z80 instruction implementation was substantially reworked in C# using earlier implementations as references; exact source provenance remains under review. Use only program images you are entitled to use.
