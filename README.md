@@ -4,6 +4,10 @@ A C# / .NET 10 emulator with a shared hardware emulation core and two independen
 
 [Live browser demo](https://voffka81.github.io/ZX_sharp/) · [CI workflow](.github/workflows/dotnet-ci.yml) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
+## Engineering contributions
+
+Developed as an independent personal engineering project, ZX_sharp brings together a custom memory subsystem, screen rendering, sound and keyboard emulation, machine integration and a shared architecture for desktop and browser frontends. The Z80 instruction implementation was substantially reworked in C# while studying existing emulator implementations.
+
 ## Architecture
 
 | Component | Responsibility |
@@ -43,4 +47,4 @@ Browser audio is not implemented. Frame pacing, CPU timing accuracy and file com
 
 ## Copyright and licensing
 
-The embedded Spectrum firmware is subject to separate copyright and historical redistribution conditions; see [third-party notices](THIRD_PARTY_NOTICES.md). Copyright © Vladimir Koshevarov for original contributions. All rights reserved in those contributions. No general open-source license is granted for the emulator source. Third-party rights and applicable license obligations remain unaffected. The Z80 instruction implementation was substantially reworked in C# using earlier implementations as references; exact source provenance remains under review. Use only program images you are entitled to use.
+The embedded Spectrum firmware is subject to separate copyright and historical redistribution conditions; see [third-party notices](THIRD_PARTY_NOTICES.md). Copyright © Vladimir Koshevarov for original contributions. All rights reserved in those contributions. No general open-source license is granted for the emulator source. Third-party rights and applicable license obligations remain unaffected. See the third-party notices for details of the Z80 implementation's unresolved source provenance. Use only program images you are entitled to use.
